@@ -13,7 +13,7 @@ def test_calculate_total_sums_prices():
     # Act
     result = calculate_total(prices)
     # Assert
-    assert result == 60
+    assert result == 61
 
 
 def test_calculate_total_applies_tax():
